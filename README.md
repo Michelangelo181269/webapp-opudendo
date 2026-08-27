@@ -1,17 +1,17 @@
 # Ciao, sono Michelangelo Lecce 👋
 
-### 🩺 Osteopata & Health Tech Developer
+### 🩺 Osteopata Specializzato in Nevralgia del Pudendo & Dolore Pelvico
 
-Benvenuto sul mio profilo GitHub! Mi occupo di salute, osteopatia specializzata (in particolare la **Nevralgia del Pudendo**) e sviluppo di soluzioni tecnologiche accessibili ed efficaci.
+Benvenuto sul mio profilo! Sono un Osteopata e mi dedico alla cura e al trattamento dei pazienti affetti da **Nevralgia del Pudendo** e sindromi da dolore pelvico cronico. Metto a disposizione dei miei pazienti strumenti pratici per facilitare il percorso terapeutico.
 
 ---
 
-## 🚀 La mia WebApp per il Dolore Pelvico
+## 📱 Strumento per i Pazienti (Diario & Dossier Sintomi)
 [![oPudendo WebApp](https://img.shields.io/badge/oPudendo_WebApp-APRI_L'APP-0055FF?style=for-the-badge&logo=rocket&logoColor=white)](https://pelvic-pain-web-app-478i.bolt.host)
 
 ---
 
-## 🌐 Connettiti con me
+## 🌐 I Miei Canali Ufficiali & Contatti
 
 [![Sito Web](https://img.shields.io/badge/Sito_Web-opudendo.it-008080?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.opudendo.it/)
 [![TikTok](https://img.shields.io/badge/TikTok-@nevralgia__pudendo__roma-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@nevralgia_pudendo_roma)
@@ -21,11 +21,11 @@ Benvenuto sul mio profilo GitHub! Mi occupo di salute, osteopatia specializzata 
 
 ---
 
-## 💡 Di cosa mi occupo
-- 🩺 **Salute & Osteopatia**: Studio e trattamento avanzato delle problematiche del nervo pudendo.
-- 💻 **Tecnologia & Web**: Sviluppo di piattaforme e strumenti utili per pazienti e professionisti.
-- 🧠 **Accessibilità & Neurodiversità**: Focus su soluzioni inclusive e chiare per DSA e ADHD.
+## 💡 Il Mio Approccio Clinico
+- 🩺 **Trattamento Osteopatico**: Valutazione e cura specialistica del dolore pelvico e della nevralgia del pudendo.
+- 📋 **Supporto al Paziente**: Guide di self-management, diario sintomi e dossier per la visita.
+- 🧠 **Accessibilità e Ascolto**: Approccio empatico, chiaro ed inclusivo per ogni paziente.
 
 ---
 
-📫 **Contatto diretto / Email:** nevralgiapudendo@gmail.com
+📫 **Contatto per visite & informazioni:** nevralgiapudendo@gmail.com | www.opudendo.it
